@@ -1,0 +1,12 @@
+/* 기본 여백 제거 */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 스크롤 제거 */
+  background-color: #ffffff;
+}
+
+/* 캔버스가 화면 꽉 채우게 */
+canvas {
+  display: block;
+}
